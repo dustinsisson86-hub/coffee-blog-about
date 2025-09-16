@@ -1,0 +1,75 @@
+body{
+     font-family: arial;
+     
+}
+img{
+    max-width: 100%;
+}
+p{
+    line-height: 4;
+}
+/*header*/
+header{
+  background-image:url(./coffee-images-main/banner.jpg);
+  background-size:cover;
+  color:white;
+  text-align: center;
+  height: 300px;
+  
+}
+
+/*main*/
+
+
+.btn {
+  display: inline-block;
+  background-color:rgb(136, 85, 22);
+  color: white;
+  text-decoration:none;
+  border-radius: 4px;
+}
+.about {
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  flex-wrap: wrap;
+}
+.about-text {
+    flex:1 ;
+    min-width: 250px;
+}
+
+.about img {
+  width: 100%;
+  height: auto;
+  margin-top: 1rem;
+  border-radius: 8px;
+  max-width: 400px;
+}
+nav-menu{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.nav-menu a:hover {
+  color: orange;            
+  text-decoration: underline;
+}
+
+
+
+
